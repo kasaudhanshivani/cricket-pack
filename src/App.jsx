@@ -3,7 +3,7 @@ import { Routes, Route } from "react-router-dom";
 import Confetti from "react-confetti";
 import Navbar from  "./component/Navbar";
 import MyCollection from  "./pages/MyCollection";
-import Home from "./pages/home";
+import Home from "./pages/Home";
 import Bronze from  "./pages/Bronze";
 import Silver from  "./pages/Silver";
 import Gold from  "./pages/Gold"
