@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "role": "BAT",
+    "team": "India",
+    "rating": 95,
+    "tier": "Legend",
+    "stats": { "runs": 12000, "avg": 59 },
+    "photo": "/assets/kohli.png"
+  },
+  {
+    "id": 2,
+    "name": "Rashid Khan",
+    "role": "BOWL",
+    "team": "Afghanistan",
+    "rating": 91,
+    "tier": "Epic",
+    "stats": { "wickets": 200, "eco": 5.4 },
+    "photo": "/assets/rashid.png"
+  }
+]
